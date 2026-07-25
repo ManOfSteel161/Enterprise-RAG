@@ -6,7 +6,7 @@ RAG (Retrieval-Augmented Generation) system for querying internal company docume
 - **LLM:** Ollama (`gemma3:4b`), local inference — no API key required
 - **Embeddings:** `sentence-transformers/all-MiniLM-L6-v2`
 - **Vector store:** ChromaDB
-- **UI:** Streamlit (`app.py`) or CLI (`app.py`)
+- **UI:** Streamlit (`app2.py`) or CLI (`app.py`)
 
 ## Setup
 
@@ -51,5 +51,3 @@ src/
 app.py           CLI entrypoint
 app2.py          Streamlit entrypoint
 ```
-
-> Note: `chroma_db/` is generated locally on first run and is git-ignored — no need to commit it.
